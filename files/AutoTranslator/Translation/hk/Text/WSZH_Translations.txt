@@ -1130,3 +1130,7 @@ Stella Sora=星塔旅人
 Rurouni Kenshin=浪客劍心
 Revue Starlight (Blau)=少女☆歌劇 Revue Starlight（Blau）
 Tales of Series (Blau)=傳說系列（Blau）
+// --- 0.8.0.1 對戰紀錄：傷害區時間軸 ---
+Clock Timeline=傷害區時間軸
+Scroll to zoom, drag to pan=滾輪縮放，拖曳平移
+Level x 7 + clock=等級 × 7 ＋ 傷害區張數

@@ -134,6 +134,11 @@ ENTRIES = [
     ('Rurouni Kenshin', '浪客劍心'),
     ('Revue Starlight (Blau)', '少女☆歌劇 Revue Starlight（Blau）'),
     ('Tales of Series (Blau)', '傳說系列（Blau）'),
+    # 2026-11-28 模擬器 0.8.0.1：對戰紀錄的傷害區時間軸圖表
+    '// --- 0.8.0.1 對戰紀錄：傷害區時間軸 ---',
+    ('Clock Timeline', '傷害區時間軸'),
+    ('Scroll to zoom, drag to pan', '滾輪縮放，拖曳平移'),
+    ('Level x 7 + clock', '等級 × 7 ＋ 傷害區張數'),
 ]
 
 

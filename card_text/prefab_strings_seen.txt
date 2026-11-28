@@ -1,0 +1,174 @@
+AI Note
+Alpha Cutoff
+BIZ UDGothic
+BIZ-UDGOTHICR Atlas
+BIZ-UDGOTHICR Atlas Material
+Badge background
+Base (RGB) Trans (A)
+Bevel Clamp
+Bevel Offset
+Bevel Roundness
+Bevel Width
+Border Color
+Border Dilate
+Border OffsetX
+Border OffsetY
+Border Softness
+Border Width
+Bump Face
+Bump Outline
+Button 1
+Button 2
+Card Name fffffffffffffffffff
+Card Text
+Clip Rect
+Color Gradient Presets/
+Color Mask
+Color Select
+Cost Select
+Cost Text
+DAL (Repreach)
+DeckBuilderSearch, Assembly-CSharp
+DeckEditorRedo, Assembly-CSharp
+DeckSelector, Assembly-CSharp
+Default Style Sheet
+Description of current effect
+Detail Albedo x2
+Detail Mask
+Diffuse Power
+Directional Light
+Edge Color
+Edge Softness
+Emilia & Puck
+Enum(Metallic Alpha,0,Albedo Alpha,1)
+Face Color
+Face Dilate
+Face Shininess
+Face Texture
+Face UV Speed X
+Face UV Speed Y
+Face with tears of joy
+Fill Color
+Fill Opacity
+Fill Texture
+Font Material
+Font Texture
+Fonts & Materials/
+GameManager, Assembly-CSharp
+Glossy Reflections
+Google Drive
+Gradient Scale
+Grinning face
+Height Scale
+Hover or focus a card to see its artwork.
+ImportMenuEntry, Assembly-CSharp
+InputField (TMP)
+Instruction Panel
+Item Background
+Item Checkmark
+Item Label
+Level Select
+Level Text
+LiberationSans SDF - Drop Shadow
+LiberationSans SDF - Outline
+Light Angle
+LineBreaking Following Characters
+LineBreaking Leading Characters
+LobbiesListManager, Assembly-CSharp
+Main Camera
+MainMenuNew, Assembly-CSharp
+Mask Coordinates
+Mask SoftnessX
+Mask SoftnessY
+Mask Texture
+Memes (Keeluah)
+NIKKE (Cloudpost)
+Name Search
+New Text
+Noto Sans JP
+NotoSansJP-Regular Atlas
+NotoSansJP-Regular Atlas Material
+NotoSansJP-Regular SDF Fallback
+OnlineChat, Assembly-CSharp
+Option A
+Option B
+Option C
+OptionsScreen, Assembly-CSharp
+Outline Color
+Outline Shininess
+Outline Softness
+Outline Texture
+Outline Thickness
+Outline UV Speed X
+Outline UV Speed Y
+Perspective Correction
+PlayerUI, Assembly-CSharp
+PopupWarning, Assembly-CSharp
+PrivateLobbyUI, Assembly-CSharp
+Reflection Color
+Reflection Cubemap
+RematchWindow, Assembly-CSharp
+Scale RatioA
+Scale RatioB
+Scale RatioC
+Scale X
+Scale Y
+Scroll View
+Scrollbar Horizontal
+Scrollbar Vertical
+Search Panel
+SearchWaitingRoom IsCharacter
+SearchWaitingRoom IsClimax
+Set Select
+Show alternate\nartwork
+Show only\nalternate art
+Sliding Area
+Smiling face with smiling eyes
+Smoothness Scale
+Smoothness texture channel
+Specular Color
+Specular Highlights
+Speed 1x
+Sprite Assets/
+Sprite Texture
+SteamEntrySceneManager, Assembly-CSharp
+SteamLobbyController, Assembly-CSharp
+Stencil Comparison
+Stencil Operation
+Stencil Read Mask
+Stencil Write Mask
+TMP Settings
+Text Area
+Text Color
+TextMeshPro/Bitmap Custom Atlas
+TextMeshPro/Distance Field (Surface)
+TextMeshPro/Distance Field Overlay
+TextMeshPro/Mobile/Distance Field
+TextMeshPro/Mobile/Distance Field (Surface)
+TextMeshPro/Mobile/Distance Field - Masking
+TextMeshPro/Mobile/Distance Field Overlay
+Texture Height
+Texture Rotation
+Texture Width
+This is a description of an effect shown when hovering over the button to activate it.
+Title Text
+Trait Search
+Trait Text
+Trigger Select
+Trigger Text
+Type Select
+Type Text
+UV Set for secondary textures
+UnityEngine.GameObject, UnityEngine
+UnityEngine.Object, UnityEngine
+Update Check
+Use Alpha Clip
+Version 0.4.0.0
+Version Number
+Vertex OffsetX
+Vertex OffsetY
+Weight Bold
+Weight Normal
+WeissSim/Card Contact
+Whether the player went first or second, based on the logged start of turn 1.
+Wipe Position

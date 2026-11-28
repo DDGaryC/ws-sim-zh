@@ -76,3 +76,6 @@ A newer version of the simulator is available: 0.8.0.0\nYou are currently runnin
 Reveal up to 6 cards=公開最多 6 張卡
 Reveal up to 3 cards=公開最多 3 張卡
 P3壞東西-1 already exists. Are you sure you want to overwrite it?\n=P3壞東西-1 已經存在，確定要覆蓋嗎？
+A newer version of the simulator is available: 0.8.0.1\nYou are currently running 0.8.0.0.\n\nUpdate now? The game will close and restart when the update is complete.=有新版本的模擬器可以更新：0.8.0.1\n\n你目前的版本是 0.8.0.0。\n\n要現在更新嗎？更新完成後遊戲會自動關閉並重新啟動。
+Exchange a Blue card in your hand with "Card Of Fate" Tomori Takamatsu in your clock?=要將手牌中 1 張 Blue 卡和傷害區的「"Card Of Fate" Tomori Takamatsu」交換嗎？
+Rest 2 characters.=橫置 2 名角色。

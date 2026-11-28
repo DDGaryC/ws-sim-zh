@@ -20,3 +20,6 @@ card_text/queue.json
 card_text/prompts_queue.json
 card_text/review_sample.txt
 card_text/jpnames_pages/
+
+# /ws-check 的反編譯快取
+card_text/_decomp/

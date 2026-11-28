@@ -1,0 +1,4 @@
+{
+"Cont: During your turn, if you have another character, this card gets +2000 power and +1 level.": "【永】你的回合中，如果你有其他的角色，这张卡的战力 +2000、等级 +1。",
+"Auto: [<sprite name=\"1cost\"/>] When your character's trigger check reveals a CX with <sprite name=\"mini_gate\"/> in its trigger icon, if you have 2 or more other <Anniversary>, <Magic>, or <Weapon> characters, you may pay the cost. If you do, draw up to 1 card, choose up to 1 card in your hand, and put it into your stock.": "【自】[<sprite name=\"1cost\"/>]你的角色的判定翻开判定图示有<sprite name=\"mini_gate\"/>的高潮时，如果你有 2 张以上其他的《Anniversary》、《Magic》或《Weapon》角色，你可以支付费用。支付的话，抽最多 1 张卡，选择你的最多 1 张手牌，放置到能量区。"
+}

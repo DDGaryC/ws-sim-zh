@@ -5697,3 +5697,4 @@ Choose a blue character to add to hand=請選擇 1 張藍色角色，加入手�
 Choose up to 2 characters to put into memory=請選擇最多 2 張角色，放置到思出區
 Choose a <Magic>, <Weapon>, or <Anniversary> character in your waiting room to swap with this card=請選擇你控制室的 1 張《Magic》、《Weapon》或《Anniversary》角色，與這張卡交替
 Choose a «Magic», «Weapon», or «Anniversary» character in your waiting room to swap with this card=請選擇你控制室的 1 張《Magic》、《Weapon》或《Anniversary》角色，與這張卡交替
+Choose up to 1 character to put into your opponent's bottom deck=請選擇最多 1 張角色，放置到對手的牌庫底。
